@@ -1,0 +1,90 @@
+{
+  "trace_id": "tr_f8f914dc",
+  "question": "What is the daily meal limit when travelling?",
+  "user_role": "employee",
+  "filters": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    },
+    "bm25_scope": "chunks readable by 'employee'"
+  },
+  "retrieved": [
+    {
+      "chunk_id": "hr_travel_policy:0",
+      "doc_id": "hr_travel_policy",
+      "semantic": 0.8365621566772461,
+      "bm25": 8.59989380767486,
+      "rrf": 0.032787,
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "heading_path": "Travel and Expense Policy > Meals"
+    },
+    {
+      "chunk_id": "fin_corporate_card_policy:0",
+      "doc_id": "fin_corporate_card_policy",
+      "semantic": 0.38254427909851074,
+      "bm25": 3.94196412271537,
+      "rrf": 0.032002,
+      "semantic_rank": 2,
+      "bm25_rank": 3,
+      "heading_path": "Corporate Card Policy > Limits"
+    },
+    {
+      "chunk_id": "legal_contract_approval:1",
+      "doc_id": "legal_contract_approval",
+      "semantic": 0.329512357711792,
+      "bm25": 2.5587161576494193,
+      "rrf": 0.030579,
+      "semantic_rank": 3,
+      "bm25_rank": 8,
+      "heading_path": "Contract Approval Procedure > Signature Authority"
+    },
+    {
+      "chunk_id": "hr_travel_policy:3",
+      "doc_id": "hr_travel_policy",
+      "semantic": 0.0011711716651916504,
+      "bm25": 3.175504898335519,
+      "rrf": 0.029469,
+      "semantic_rank": 11,
+      "bm25_rank": 5,
+      "heading_path": "Travel and Expense Policy > Air Travel"
+    },
+    {
+      "chunk_id": "hr_holiday_calendar:1",
+      "doc_id": "hr_holiday_calendar",
+      "semantic": 0.0032485127449035645,
+      "bm25": 1.3332070043513653,
+      "rrf": 0.029236,
+      "semantic_rank": 6,
+      "bm25_rank": 11,
+      "heading_path": "Company Holiday Calendar > Observed Holidays"
+    }
+  ],
+  "prompt": "You answer questions about company documents using ONLY the numbered sources below.\n\nRules:\n1. Every sentence of your answer must end with a citation marker such as [1] or [2][3], naming the source(s) that support it.\n2. Use only facts that appear in the sources. Do not use outside knowledge and do not guess.\n3. If the sources do not contain the answer, reply with exactly: I don't have enough information to answer that.\n4. Never mention documents, permissions or sources that are not listed below.\n\nSOURCES:\n[1] doc_id=hr_travel_policy | chunk_id=hr_travel_policy:0 | Travel and Expense Policy > Meals\nEmployees can claim up to $75 per day for meals when travelling on company business. Alcohol is not reimbursable.\n\nReceipts are required for any single meal above $25.\n\n[2] doc_id=fin_corporate_card_policy | chunk_id=fin_corporate_card_policy:0 | Corporate Card Policy > Limits\nThe default corporate card limit is $3,000 per month. Managers can request an increase up to $10,000.\n\n[3] doc_id=legal_contract_approval | chunk_id=legal_contract_approval:1 | Contract Approval Procedure > Signature Authority\n| Role | Signature limit |\n| Director | $50,000 |\n| Vice President | $250,000 |\n| Chief Financial Officer | $1,000,000 |\n\n[4] doc_id=hr_travel_policy | chunk_id=hr_travel_policy:3 | Travel and Expense Policy > Air Travel\nBook economy class for any flight under 6 hours. Business class requires manager approval for flights over 6 hours.\n\n[5] doc_id=hr_holiday_calendar | chunk_id=hr_holiday_calendar:1 | Company Holiday Calendar > Observed Holidays\n| Holiday | Date |\n| New Year's Day | January 1 |\n| Independence Day | July 4 |\n| Thanksgiving | Fourth Thursday of November |\n| Winter Break | December 24 to January 1 |\n\nQUESTION: What is the daily meal limit when travelling?\n\nANSWER:",
+  "raw_answer": "Employees can claim up to $75 per day for meals when travelling on company business [1].",
+  "answer": "Employees can claim up to $75 per day for meals when travelling on company business [1].",
+  "citations": [
+    {
+      "ref": 1,
+      "doc_id": "hr_travel_policy",
+      "title": "Travel and Expense Policy",
+      "chunk_id": "hr_travel_policy:0",
+      "excerpt": "Employees can claim up to $75 per day for meals when travelling on company business. Alcohol is not reimbursable.\n\nReceipts are required for any single meal above $25."
+    }
+  ],
+  "decision": "answered",
+  "latency_ms": {
+    "filter": 0.759,
+    "semantic": 4.285,
+    "bm25": 0.165,
+    "fuse": 0.017,
+    "gate": 0.029,
+    "prompt": 0.028,
+    "llm": 0.19,
+    "verify": 0.011,
+    "total": 5.579
+  },
+  "n_accessible_chunks": 54,
+  "support_score": 0.7001
+}

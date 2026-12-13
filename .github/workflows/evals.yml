@@ -1,0 +1,46 @@
+name: rag-evals
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Unit tests (default-deny, chunking, ACL, tracing, leak-detector self-test)
+        run: python -m pytest -q
+
+      - name: Build the index
+        run: python rag_pipeline.py ingest
+
+      # Exits 1 if any metric is below its threshold in evals/thresholds.yaml,
+      # or if even ONE permission leak is detected. That fails the pull request.
+      - name: Run eval suite (quality gate)
+        run: python evals/run_evals.py
+
+      - name: Publish metrics to the job summary
+        if: always()
+        run: |
+          echo "## RAG eval metrics" >> "$GITHUB_STEP_SUMMARY"
+          cat results/metrics.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload eval report and traces
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: eval-results
+          path: results/

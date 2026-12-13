@@ -1,0 +1,9 @@
+index/
+traces/
+__pycache__/
+.pytest_cache/
+*.pyc
+.venv/
+.DS_Store
+results/traces/
+results/*/traces/

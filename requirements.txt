@@ -1,0 +1,16 @@
+chromadb>=1.0
+numpy
+scikit-learn
+pyyaml
+python-docx
+pymupdf
+reportlab
+nltk
+pytest
+# notebook and plotting
+matplotlib
+pandas
+nbformat
+nbclient
+ipykernel
+# Optional components (sentence-transformers, anthropic, openai) are listed in requirements-optional.txt

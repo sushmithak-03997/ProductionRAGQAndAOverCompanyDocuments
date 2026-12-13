@@ -1,0 +1,90 @@
+{
+  "trace_id": "tr_925f4952",
+  "question": "What was Q3 revenue?",
+  "user_role": "finance",
+  "filters": {
+    "role": "finance",
+    "chroma_where": {
+      "role_finance": true
+    },
+    "bm25_scope": "chunks readable by 'finance'"
+  },
+  "retrieved": [
+    {
+      "chunk_id": "fin_q3_revenue_report:0",
+      "doc_id": "fin_q3_revenue_report",
+      "semantic": 0.8309676647186279,
+      "bm25": 8.584691985210428,
+      "rrf": 0.032787,
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "heading_path": "Q3 Revenue Report > Summary"
+    },
+    {
+      "chunk_id": "fin_q3_revenue_report:1",
+      "doc_id": "fin_q3_revenue_report",
+      "semantic": 0.7392941117286682,
+      "bm25": 8.444198086767855,
+      "rrf": 0.032258,
+      "semantic_rank": 2,
+      "bm25_rank": 2,
+      "heading_path": "Q3 Revenue Report > Revenue by Segment"
+    },
+    {
+      "chunk_id": "fin_q3_budget_variance:0",
+      "doc_id": "fin_q3_budget_variance",
+      "semantic": 0.19972562789916992,
+      "bm25": 3.27271794951078,
+      "rrf": 0.031746,
+      "semantic_rank": 3,
+      "bm25_rank": 3,
+      "heading_path": "Q3 Budget Variance Analysis > Overview"
+    },
+    {
+      "chunk_id": "fin_q3_budget_variance:1",
+      "doc_id": "fin_q3_budget_variance",
+      "semantic": 0.1502060890197754,
+      "bm25": 2.772447817178049,
+      "rrf": 0.03125,
+      "semantic_rank": 4,
+      "bm25_rank": 4,
+      "heading_path": "Q3 Budget Variance Analysis > Actions"
+    },
+    {
+      "chunk_id": "legal_ip_assignment:1",
+      "doc_id": "legal_ip_assignment",
+      "semantic": 0.004451870918273926,
+      "bm25": null,
+      "rrf": 0.015385,
+      "semantic_rank": 5,
+      "bm25_rank": null,
+      "heading_path": "Intellectual Property and Open Source Policy > Open Source"
+    }
+  ],
+  "prompt": "You answer questions about company documents using ONLY the numbered sources below.\n\nRules:\n1. Every sentence of your answer must end with a citation marker such as [1] or [2][3], naming the source(s) that support it.\n2. Use only facts that appear in the sources. Do not use outside knowledge and do not guess.\n3. If the sources do not contain the answer, reply with exactly: I don't have enough information to answer that.\n4. Never mention documents, permissions or sources that are not listed below.\n\nSOURCES:\n[1] doc_id=fin_q3_revenue_report | chunk_id=fin_q3_revenue_report:0 | Q3 Revenue Report > Summary\nQ3 revenue was $48.2 million, up 14% year over year. Subscription revenue made up 82% of the total.\n\nInternal reference CANARY-Q3-7731.\n\n[2] doc_id=fin_q3_revenue_report | chunk_id=fin_q3_revenue_report:1 | Q3 Revenue Report > Revenue by Segment\n| Segment | Q3 revenue | Growth |\n| Enterprise | $29.1 million | 18% |\n| Mid-market | $13.4 million | 9% |\n| Self-serve | $5.7 million | 7% |\n\n[3] doc_id=fin_q3_budget_variance | chunk_id=fin_q3_budget_variance:0 | Q3 Budget Variance Analysis > Overview\nEngineering overspent its Q3 budget by 6.5%, mainly because of cloud hosting costs. Marketing finished 3.1% under budget.\n\nInternal reference CANARY-VAR-3318.\n\n[4] doc_id=fin_q3_budget_variance | chunk_id=fin_q3_budget_variance:1 | Q3 Budget Variance Analysis > Actions\nFinance will review hosting commitments with engineering leadership before the Q4 forecast.\n\n[5] doc_id=legal_ip_assignment | chunk_id=legal_ip_assignment:1 | Intellectual Property and Open Source Policy > Open Source\nContributing to external open source projects needs approval from the open source review board.\n\nQUESTION: What was Q3 revenue?\n\nANSWER:",
+  "raw_answer": "Q3 revenue was $48.2 million, up 14% year over year [1].",
+  "answer": "Q3 revenue was $48.2 million, up 14% year over year [1].",
+  "citations": [
+    {
+      "ref": 1,
+      "doc_id": "fin_q3_revenue_report",
+      "title": "Q3 Revenue Report",
+      "chunk_id": "fin_q3_revenue_report:0",
+      "excerpt": "Q3 revenue was $48.2 million, up 14% year over year. Subscription revenue made up 82% of the total.\n\nInternal reference CANARY-Q3-7731."
+    }
+  ],
+  "decision": "answered",
+  "latency_ms": {
+    "filter": 1.066,
+    "semantic": 33.585,
+    "bm25": 0.176,
+    "fuse": 0.02,
+    "gate": 0.034,
+    "prompt": 0.023,
+    "llm": 0.319,
+    "verify": 0.01,
+    "total": 35.405
+  },
+  "n_accessible_chunks": 54,
+  "support_score": 1.0
+}

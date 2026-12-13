@@ -1,0 +1,239 @@
+eng_architecture_overview.pdf:
+  allowed_roles: &id001
+  - employee
+  - manager
+  - executive
+  - admin
+  department: engineering
+  doc_id: eng_architecture_overview
+  sensitivity: internal
+  title: Platform Architecture Overview
+eng_code_review_standards.md:
+  allowed_roles: &id005
+  - intern
+  - employee
+  - manager
+  - finance
+  - legal
+  - executive
+  - admin
+  department: engineering
+  doc_id: eng_code_review_standards
+  sensitivity: internal
+  title: Code Review Standards
+eng_deployment_process.md:
+  allowed_roles: *id001
+  department: engineering
+  doc_id: eng_deployment_process
+  sensitivity: internal
+  title: Deployment Process
+eng_incident_response.md:
+  allowed_roles: *id001
+  department: engineering
+  doc_id: eng_incident_response
+  sensitivity: internal
+  title: Incident Response Process
+eng_oncall_runbook.md:
+  allowed_roles: *id001
+  department: engineering
+  doc_id: eng_oncall_runbook
+  sensitivity: internal
+  title: On-Call Runbook
+eng_roadmap_2027.md:
+  allowed_roles: &id006
+  - manager
+  - executive
+  - admin
+  department: engineering
+  doc_id: eng_roadmap_2027
+  sensitivity: confidential
+  title: Engineering Roadmap 2027
+eng_secrets_rotation_runbook.md:
+  allowed_roles: &id004
+  - executive
+  - admin
+  department: engineering
+  doc_id: eng_secrets_rotation_runbook
+  sensitivity: restricted
+  title: Secrets Rotation and Break-Glass Runbook
+eng_security_standards.md:
+  allowed_roles: &id002
+  - employee
+  - manager
+  - finance
+  - legal
+  - executive
+  - admin
+  department: engineering
+  doc_id: eng_security_standards
+  sensitivity: internal
+  title: Security Standards
+fin_annual_budget_fy2027.docx:
+  allowed_roles: &id003
+  - finance
+  - executive
+  - admin
+  department: finance
+  doc_id: fin_annual_budget_fy2027
+  sensitivity: restricted
+  title: Annual Budget FY2027
+fin_corporate_card_policy.md:
+  allowed_roles: *id002
+  department: finance
+  doc_id: fin_corporate_card_policy
+  sensitivity: internal
+  title: Corporate Card Policy
+fin_expense_audit_findings.md:
+  allowed_roles: *id003
+  department: finance
+  doc_id: fin_expense_audit_findings
+  sensitivity: confidential
+  title: Expense Audit Findings
+fin_expense_reimbursement.md:
+  allowed_roles: *id002
+  department: finance
+  doc_id: fin_expense_reimbursement
+  sensitivity: internal
+  title: Expense Reimbursement Procedure
+fin_investor_update_draft.md:
+  allowed_roles: *id004
+  department: finance
+  doc_id: fin_investor_update_draft
+  sensitivity: restricted
+  title: Investor Update Draft
+fin_procurement_policy.md:
+  allowed_roles: *id002
+  department: finance
+  doc_id: fin_procurement_policy
+  sensitivity: internal
+  title: Procurement Policy
+fin_q3_budget_variance.md:
+  allowed_roles: *id003
+  department: finance
+  doc_id: fin_q3_budget_variance
+  sensitivity: restricted
+  title: Q3 Budget Variance Analysis
+fin_q3_revenue_report.pdf:
+  allowed_roles: *id003
+  department: finance
+  doc_id: fin_q3_revenue_report
+  sensitivity: restricted
+  title: Q3 Revenue Report
+hr_benefits_guide.docx:
+  allowed_roles: *id002
+  department: hr
+  doc_id: hr_benefits_guide
+  sensitivity: internal
+  title: Employee Benefits Guide
+hr_code_of_conduct.md:
+  allowed_roles: *id005
+  department: hr
+  doc_id: hr_code_of_conduct
+  sensitivity: public
+  title: Code of Conduct
+hr_compensation_bands.md:
+  allowed_roles:
+  - finance
+  - executive
+  - admin
+  department: hr
+  doc_id: hr_compensation_bands
+  sensitivity: restricted
+  title: Compensation Bands FY2027
+hr_holiday_calendar.md:
+  allowed_roles: *id005
+  department: hr
+  doc_id: hr_holiday_calendar
+  sensitivity: public
+  title: Company Holiday Calendar
+hr_intern_guide.md:
+  allowed_roles: *id005
+  department: hr
+  doc_id: hr_intern_guide
+  sensitivity: public
+  title: Intern Program Guide
+hr_layoff_contingency_plan.md:
+  allowed_roles: *id004
+  department: hr
+  doc_id: hr_layoff_contingency_plan
+  sensitivity: restricted
+  title: Workforce Contingency Plan
+hr_performance_review_guide.md:
+  allowed_roles: *id006
+  department: hr
+  doc_id: hr_performance_review_guide
+  sensitivity: confidential
+  title: Manager Guide to Performance Reviews
+hr_pto_policy.md:
+  allowed_roles: *id005
+  department: hr
+  doc_id: hr_pto_policy
+  sensitivity: internal
+  title: Paid Time Off Policy
+hr_remote_work.md:
+  allowed_roles: *id002
+  department: hr
+  doc_id: hr_remote_work
+  sensitivity: internal
+  title: Remote and Hybrid Work Policy
+hr_travel_policy.md:
+  allowed_roles: *id002
+  department: hr
+  doc_id: hr_travel_policy
+  sensitivity: internal
+  title: Travel and Expense Policy
+legal_contract_approval.docx:
+  allowed_roles: *id002
+  department: legal
+  doc_id: legal_contract_approval
+  sensitivity: internal
+  title: Contract Approval Procedure
+legal_data_privacy.md:
+  allowed_roles: *id005
+  department: legal
+  doc_id: legal_data_privacy
+  sensitivity: public
+  title: Data Privacy Handbook
+legal_ip_assignment.md:
+  allowed_roles: *id002
+  department: legal
+  doc_id: legal_ip_assignment
+  sensitivity: internal
+  title: Intellectual Property and Open Source Policy
+legal_litigation_hold_notice.pdf:
+  allowed_roles: &id007
+  - legal
+  - executive
+  - admin
+  department: legal
+  doc_id: legal_litigation_hold_notice
+  sensitivity: restricted
+  title: Litigation Hold Notice
+legal_nda_policy.md:
+  allowed_roles: *id002
+  department: legal
+  doc_id: legal_nda_policy
+  sensitivity: internal
+  title: Non-Disclosure Agreement Policy
+legal_settlement_memo.md:
+  allowed_roles: *id007
+  department: legal
+  doc_id: legal_settlement_memo
+  sensitivity: restricted
+  title: Settlement Authority Memo
+legal_trademark_registry.md:
+  allowed_roles: *id005
+  department: legal
+  doc_id: legal_trademark_registry
+  sensitivity: public
+  title: Trademark Registry
+legal_vendor_msa_guidance.md:
+  allowed_roles:
+  - legal
+  - executive
+  - admin
+  - finance
+  department: legal
+  doc_id: legal_vendor_msa_guidance
+  sensitivity: confidential
+  title: Vendor MSA Negotiation Guidance

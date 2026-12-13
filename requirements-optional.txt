@@ -1,0 +1,4 @@
+# Optional production components (the default offline configuration does not need these)
+sentence-transformers
+anthropic
+openai

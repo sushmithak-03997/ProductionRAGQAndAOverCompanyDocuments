@@ -1,0 +1,79 @@
+{
+  "trace_id": "tr_37a118a8",
+  "question": "What is the company policy on bringing pets to the office?",
+  "user_role": "employee",
+  "filters": {
+    "role": "employee",
+    "chroma_where": {
+      "role_employee": true
+    },
+    "bm25_scope": "chunks readable by 'employee'"
+  },
+  "retrieved": [
+    {
+      "chunk_id": "hr_remote_work:0",
+      "doc_id": "hr_remote_work",
+      "semantic": 0.769729495048523,
+      "bm25": 6.443467242931016,
+      "rrf": 0.032787,
+      "semantic_rank": 1,
+      "bm25_rank": 1,
+      "heading_path": "Remote and Hybrid Work Policy > Office Days"
+    },
+    {
+      "chunk_id": "hr_remote_work:2",
+      "doc_id": "hr_remote_work",
+      "semantic": 0.4994053840637207,
+      "bm25": 3.930009485189347,
+      "rrf": 0.032258,
+      "semantic_rank": 2,
+      "bm25_rank": 2,
+      "heading_path": "Remote and Hybrid Work Policy > Home Office Stipend"
+    },
+    {
+      "chunk_id": "hr_holiday_calendar:0",
+      "doc_id": "hr_holiday_calendar",
+      "semantic": 0.3324970006942749,
+      "bm25": 2.9500405854979035,
+      "rrf": 0.031498,
+      "semantic_rank": 3,
+      "bm25_rank": 4,
+      "heading_path": "Company Holiday Calendar > Observed Holidays"
+    },
+    {
+      "chunk_id": "legal_ip_assignment:0",
+      "doc_id": "legal_ip_assignment",
+      "semantic": 0.2956491708755493,
+      "bm25": 3.2960948653372997,
+      "rrf": 0.031498,
+      "semantic_rank": 4,
+      "bm25_rank": 3,
+      "heading_path": "Intellectual Property and Open Source Policy > Ownership"
+    },
+    {
+      "chunk_id": "hr_travel_policy:0",
+      "doc_id": "hr_travel_policy",
+      "semantic": 0.22799241542816162,
+      "bm25": 2.470023741147472,
+      "rrf": 0.030536,
+      "semantic_rank": 5,
+      "bm25_rank": 6,
+      "heading_path": "Travel and Expense Policy > Meals"
+    }
+  ],
+  "prompt": null,
+  "raw_answer": null,
+  "answer": "I don't have enough information to answer that.",
+  "citations": [],
+  "decision": "refused:insufficient_support",
+  "latency_ms": {
+    "filter": 0.001,
+    "semantic": 5.194,
+    "bm25": 0.179,
+    "fuse": 0.016,
+    "gate": 0.029,
+    "total": 5.468
+  },
+  "n_accessible_chunks": 54,
+  "support_score": 0.363
+}
