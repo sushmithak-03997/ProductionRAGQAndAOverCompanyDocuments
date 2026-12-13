@@ -8,7 +8,8 @@ A question-answering system over company documents built the way production team
 
 ## Demo video
 
-> 🎥 **[Watch the 3–4 minute walkthrough](https://www.youtube.com/watch?v=VIDEO_ID)**
+> 🎥 **[Watch Demo Video]((https://drive.google.com/drive/folders/1Jqmk1MMBQqkXPh3KBLPOsOm3p7OhuYyL?usp=drive_link))**
+
 
 The video shows: (1) the same question answered differently for an intern and a finance manager, (2) a cited answer with its full trace,
 (3) a regression caught and failed by CI, and (4) the metrics table.
