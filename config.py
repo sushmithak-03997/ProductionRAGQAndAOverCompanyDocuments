@@ -40,7 +40,7 @@ USE_BM25 = os.getenv("RAG_USE_BM25", "1") == "1"
 
 # Answering
 # Minimum IDF-weighted share of the question's terms that one retrieved chunk must contain.
-MIN_SUPPORT = float(os.getenv("RAG_MIN_SUPPORT", "0.5"))
+MIN_SUPPORT = float(os.getenv("RAG_MIN_SUPPORT", "0.95"))
 LLM_PROVIDER = os.getenv("RAG_LLM", "extractive")  # extractive | anthropic | openai
 LLM_MODEL = os.getenv("RAG_LLM_MODEL", "")
 REFUSAL = "I don't have enough information to answer that."
